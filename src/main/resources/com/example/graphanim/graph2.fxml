@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<Pane fx:id="graphPane" prefHeight="647.0" prefWidth="994.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.graphanim.GraphController">
+
+    <!-- Start/End Selection -->
+    <ComboBox fx:id="startBox" layoutX="50" layoutY="20" prefWidth="150" />
+    <ComboBox fx:id="endBox" layoutX="250" layoutY="20" prefWidth="150" />
+    <Button fx:id="findPathBtn" layoutX="450" layoutY="20" text="Find Shortest Path" />
+
+    <!-- Nodes -->
+    <Circle fx:id="nodeA" centerX="100" centerY="150" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="A" x="95" y="145" />
+
+    <Circle fx:id="nodeB" centerX="250" centerY="80" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="B" x="245" y="75" />
+
+    <Circle fx:id="nodeC" centerX="200" centerY="250" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="C" x="195" y="245" />
+
+    <Circle fx:id="nodeD" centerX="400" centerY="150" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="D" x="395" y="145" />
+
+    <Circle fx:id="nodeE" centerX="350" centerY="300" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="E" x="345" y="295" />
+
+    <Circle fx:id="nodeF" centerX="150" centerY="350" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="F" x="145" y="345" />
+
+    <Circle fx:id="nodeG" centerX="500" centerY="250" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="G" x="495" y="245" />
+
+    <Circle fx:id="nodeH" centerX="450" centerY="400" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="H" x="445" y="395" />
+
+    <Circle fx:id="nodeI" centerX="650" centerY="350" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="I" x="645" y="345" />
+
+    <Circle fx:id="nodeJ" centerX="700" centerY="200" radius="15" style="-fx-fill: lightblue;" />
+    <Text text="J" x="695" y="195" />
+
+    <!-- Weighted edges using QuadCurve -->
+    <QuadCurve fx:id="edgeAB" controlX="157.0" controlY="62.79999923706055" endX="250" endY="80" fill="transparent" startX="100" startY="150" stroke="black" />
+    <Text text="4" x="175" y="70" />
+
+    <QuadCurve fx:id="edgeAC" controlX="150" controlY="200" endX="200" endY="250" fill="transparent" startX="100" startY="150" stroke="black" />
+    <Text text="2" x="150" y="200" />
+
+    <QuadCurve fx:id="edgeBD" controlX="325" controlY="50" endX="400" endY="150" fill="transparent" startX="250" startY="80" stroke="black" />
+    <Text text="5" x="325" y="90" />
+
+    <QuadCurve fx:id="edgeBE" controlX="300" controlY="100" endX="350" endY="300" fill="transparent" startX="250" startY="80" stroke="black" />
+    <Text text="10" x="300" y="150" />
+
+    <QuadCurve fx:id="edgeCF" controlX="175" controlY="300" endX="150" endY="350" fill="transparent" startX="200" startY="250" stroke="black" />
+    <Text text="3" x="160" y="300" />
+
+    <QuadCurve fx:id="edgeCD" controlX="300" controlY="200" endX="400" endY="150" fill="transparent" startX="200" startY="250" stroke="black" />
+    <Text text="4" x="300" y="180" />
+
+    <QuadCurve fx:id="edgeDG" controlX="450" controlY="150" endX="500" endY="250" fill="transparent" startX="400" startY="150" stroke="black" />
+    <Text text="2" x="450" y="180" />
+
+    <QuadCurve fx:id="edgeEH" controlX="400" controlY="350" endX="450" endY="400" fill="transparent" startX="350" startY="300" stroke="black" />
+    <Text text="1" x="400" y="350" />
+
+    <QuadCurve fx:id="edgeFH" controlX="300" controlY="380" endX="450" endY="400" fill="transparent" startX="150" startY="350" stroke="black" />
+    <Text text="6" x="300" y="380" />
+
+    <QuadCurve fx:id="edgeGI" controlX="575" controlY="250" endX="650" endY="350" fill="transparent" startX="500" startY="250" stroke="black" />
+    <Text text="3" x="575" y="300" />
+
+    <QuadCurve fx:id="edgeIJ" controlX="675" controlY="300" endX="700" endY="200" fill="transparent" startX="650" startY="350" stroke="black" />
+    <Text text="4" x="675" y="270" />
+
+    <!-- Moving dot -->
+    <Circle fx:id="movingDot" radius="7" style="-fx-fill: red;" />
+</Pane>
